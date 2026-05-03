@@ -1,0 +1,284 @@
+Index Type,Sector,No. of Constituents,Launch Date,1 Year Return,5 Year Return,5 Year Std Dev,Beta (NIFTY 50),Correlation (NIFTY 50),Top 3 Holdings,Top 3 Sector Representation,
+Thematic,Nifty India Defence,18,"January 19, 2022",28.88,64.88,26.92,0.99,0.52,"1: Bharat Electronics Ltd. (21.01)
+2: Hindustan Aeronautics Ltd. (19.48)
+3: Bharat Forge Ltd. (12.13)","1: Capital Goods (76.26)
+2: Automobile and Auto Components (12.13)
+3: Chemicals (11.61)",
+Sectoral,Nifty MidSmall Financial Services,30,"August 03, 2022",26.83,30.71,21.66,1.14,0.75,"1: BSE Ltd. (10.02)
+2: PB Fintech Ltd. (5.96)
+3: Federal Bank Ltd. (5.75)",,
+Thematic,Nifty Capital Markets,15,"September 09, 2024",22.88,38.14,24.56,1.07,0.62,"1: BSE Ltd. (22.57)
+2: HDFC Asset Management Company Ltd. (15.15)
+3: Multi Commodity Exchange of India Ltd. (13.07)",1: Financial Services (100.00),
+Sectoral,Nifty PSU Bank,12,"August 30, 2007",22.5,46.76,29.56,1.33,0.63,"1: State Bank of India (32.44)
+2: Bank of Baroda (14.56)
+3: Canara Bank (13.08)",,
+Sectoral,Nifty Financial Services Ex-Bank,30,"February 02, 2022",21.19,24.18,19.43,1.16,0.84,"1: Bajaj Finance Ltd. (16.80)
+2: Bajaj Finserv Ltd. (7.22)
+3: Shriram Finance Ltd. (6.35)",,
+Thematic,Nifty REITs &amp InvITs,9,"April 11, 2023",20.12,15.68,9.47,0.14,0.2,"1: EMBASSY OFFICE PARKS REIT (32.05)
+2: Nexus Select Trust (16.41)
+3: Brookfield India Real Estate Trust (14.06)",,
+Thematic,NIFTY MIDCAP LIQUID 15,15,"May 08, 2014",17.39,32.61,20.22,1.1,0.77,"1: BSE Ltd. (11.42)
+2: Hero MotoCorp Ltd. (8.12)
+3: Suzlon Energy Ltd. (8.12)","1: Financial Services (41.45)
+2: Capital Goods (14.74)
+3: Information Technology (13.87)",
+Thematic,NIFTY100 LIQUID 15,16,"July 08, 2013",16.56,23.84,16.79,1.11,0.93,"1: Reliance Industries Ltd. (15.55)
+2: Bharti Airtel Ltd. (15.24)
+3: State Bank of India (11.30)","1: Financial Services (31.41)
+2: Oil, Gas & Consumable Fuels (15.55)
+3: Telecommunication (15.24)",
+Thematic,NIFTY INDIA CORPORATE GROUP INDEX - MAHINDRA GROUP,8,"December 16, 2015",16.55,31.6,21.65,1.09,0.71,"1: Mahindra & Mahindra Ltd. (67.69)
+2: Tech Mahindra Ltd. (21.78)
+3: Mahindra & Mahindra Financial Services Ltd. (6.85)","1: Automobile and Auto Components (67.69)
+2: Information Technology (21.78)
+3: Financial Services (6.85)",
+Sectoral,Nifty Auto,16,"July 12, 2011",15.07,29.35,19.28,1.01,0.74,"1: Mahindra & Mahindra Ltd. (24.55)
+2: Maruti Suzuki India Ltd. (16.87)
+3: Bajaj Auto Ltd. (7.83)",,
+Sectoral,Nifty Metal,15,"July 12, 2011",14.76,37.12,27.35,1.31,0.68,"1: Tata Steel Ltd. (19.88)
+2: Hindalco Industries Ltd. (16.15)
+3: JSW Steel Ltd. (14.86)",,
+Sectoral,Nifty Financial Services,20,"September 07, 2011",14.75,19.48,17.88,1.12,0.89,"1: HDFC Bank Ltd. (31.99)
+2: ICICI Bank Ltd. (20.36)
+3: State Bank of India (8.25)",,
+Sectoral,Nifty Financial Services 25/50,20,"May 20, 2020",14.65,22.54,17.6,1.12,0.9,"1: HDFC Bank Ltd. (18.62)
+2: ICICI Bank Ltd. (17.52)
+3: State Bank of India (8.02)",,
+Thematic,Nifty India Internet,21,"February 28, 2025",13.54,10.27,24.41,1.17,0.66,"1: Eternal Ltd. (18.69)
+2: PB Fintech Ltd. (14.38)
+3: Info Edge (India) Ltd. (12.79)","1: Consumer Services (63.80)
+2: Financial Services (34.92)
+3: Media, Entertainment & Publication (1.28)",
+Thematic,Nifty Transportation &amp Logistics,31,"February 22, 2022",13.5,30.97,18.28,1.03,0.8,"1: Mahindra & Mahindra Ltd. (15.49)
+2: Eternal Ltd. (11.09)
+3: Maruti Suzuki India Ltd. (10.65)",,
+Thematic,Nifty Mobility,31,"December 07, 2021",13.17,29.43,18,1.04,0.82,"1: Maruti Suzuki India Ltd. (7.88)
+2: Mahindra & Mahindra Ltd. (7.83)
+3: Eternal Ltd. (7.58)","1: Automobile and Auto Components (55.70)
+2: Services (16.45)
+3: Oil, Gas & Consumable Fuels (11.51)",
+Sectoral,Nifty Bank,12,"September 15, 2003",13.13,20.19,18.5,1.12,0.86,"1: HDFC Bank Ltd. (27.97)
+2: ICICI Bank Ltd. (23.01)
+3: State Bank of India (9.32)",,
+Sectoral,Nifty Private Bank,10,"January 05, 2016",11.84,16.88,18.68,1.12,0.85,"1: HDFC Bank Ltd. (21.02)
+2: Axis Bank Ltd. (19.83)
+3: ICICI Bank Ltd. (19.77)",,
+Thematic,NIFTY INDIA CORPORATE GROUP INDEX - ADITYA BIRLA GROUP,13,"December 16, 2015",11.21,24.79,20.84,1.12,0.76,"1: UltraTech Cement Ltd. (34.92)
+2: Grasim Industries Ltd. (19.52)
+3: Hindalco Industries Ltd. (18.90)","1: Construction Materials (55.68)
+2: Metals & Mining (18.90)
+3: Financial Services (11.25)",
+Thematic,NIFTY INDIA TOURISM,17,"June 18, 2024",10.92,27.5,21.73,1.05,0.68,"1: Indian Hotels Co. Ltd. (20.45)
+2: InterGlobe Aviation Ltd. (20.01)
+3: GMR Airports Ltd. (13.07)","1: Consumer Services (66.92)
+2: Services (33.08)",
+Thematic,Nifty Rural,76,"July 25, 2024",9.37,22.74,14.64,0.94,0.91,"1: Bharti Airtel Ltd. (10.23)
+2: ITC Ltd. (7.40)
+3: State Bank of India (7.10)","1: Financial Services (25.74)
+2: Fast Moving Consumer Goods (18.86)
+3: Automobile and Auto Components (18.11)",
+Thematic,NIFTY INFRASTRUCTURE,30,"August 07, 2007",9.35,26.45,16.73,1.05,0.88,"1: Reliance Industries Ltd. (20.56)
+2: Bharti Airtel Ltd. (14.98)
+3: Larsen & Toubro Ltd. (12.66)","1: Oil, Gas & Consumable Fuels (29.26)
+2: Telecommunication (16.26)
+3: Construction (12.66)",
+Thematic,NIFTY INDIA CONSUMPTION,30,"July 12, 2011",9.24,21.19,13.76,0.79,0.82,"1: Bharti Airtel Ltd. (10.48)
+2: ITC Ltd. (10.37)
+3: Mahindra & Mahindra Ltd. (8.69)","1: Fast Moving Consumer Goods (27.40)
+2: Automobile and Auto Components (24.48)
+3: Consumer Services (14.21)",
+Thematic,NIFTY INDIA NEW AGE CONSUMPTION,76,"October 25, 2024",8.49,26.6,17.34,1,0.82,"1: Titan Company Ltd. (5.50)
+2: Bharti Airtel Ltd. (5.26)
+3: Maruti Suzuki India Ltd. (4.93)","1: Consumer Services (24.17)
+2: Automobile and Auto Components (23.23)
+3: Consumer Durables (15.57)",
+Thematic,Nifty India Manufacturing,75,"August 16, 2021",8.15,26.67,15.71,0.93,0.83,"1: Reliance Industries Ltd. (5.31)
+2: Maruti Suzuki India Ltd. (4.88)
+3: Mahindra & Mahindra Ltd. (4.85)","1: Automobile and Auto Components (26.44)
+2: Capital Goods (21.30)
+3: Healthcare (16.25)",
+Thematic,NIFTY500 MULTICAP INDIA MANUFATURING 50:30:20,77,"March 06, 2024",7.69,27.42,16.2,0.95,0.83,"1: Reliance Industries Ltd. (10.59)
+2: Mahindra & Mahindra Ltd. (6.49)
+3: Maruti Suzuki India Ltd. (4.46)","1: Automobile and Auto Components (23.76)
+2: Capital Goods (20.89)
+3: Healthcare (19.97)",
+Thematic,Nifty100 ESG Sector Leaders,60,"June 15, 2020",7.53,17.26,14,0.97,0.98,"1: Reliance Industries Ltd. (10.08)
+2: ICICI Bank Ltd. (9.95)
+3: HDFC Bank Ltd. (9.92)","1: Financial Services (29.00)
+2: Information Technology (12.91)
+3: Oil, Gas & Consumable Fuels (11.41)",
+Thematic,NIFTY100 Enhanced ESG,81,"March 27, 2018",6.97,18.37,14.21,0.97,0.96,"1: ICICI Bank Ltd. (6.92)
+2: HDFC Bank Ltd. (6.28)
+3: Infosys Ltd. (6.20)","1: Financial Services (34.47)
+2: Information Technology (17.59)
+3: Automobile and Auto Components (9.43)",
+Thematic,NIFTY COMMODITIES,30,"September 07, 2011",6.96,25.41,19.04,1.09,0.81,"1: Reliance Industries Ltd. (10.37)
+2: NTPC Ltd. (7.62)
+3: Tata Steel Ltd. (7.21)","1: Oil, Gas & Consumable Fuels (28.87)
+2: Metals & Mining (25.60)
+3: Power (20.94)","1: Automobile and Auto Components (63.08)
+2: Capital Goods (12.28)
+3: Information Technology (12.17)"
+Thematic,NIFTY100 ESG,86,"March 27, 2018",6.94,18.39,14.2,0.96,0.96,"1: ICICI Bank Ltd. (6.88)
+2: HDFC Bank Ltd. (6.24)
+3: Infosys Ltd. (6.08)","1: Financial Services (34.46)
+2: Information Technology (17.24)
+3: Automobile and Auto Components (9.24)",
+Sectoral,Nifty Oil & Gas,15,"January 15, 2020",6.93,21.87,20.2,1.02,0.72,"1: Reliance Industries Ltd. (33.42)
+2: Oil & Natural Gas Corporation Ltd. (14.86)
+3: Bharat Petroleum Corporation Ltd. (10.36)",,
+Thematic,NIFTY SERVICES SECTOR,30,"June 01, 1999",6.61,17.55,15.43,1.05,0.96,"1: HDFC Bank Ltd. (20.64)
+2: ICICI Bank Ltd. (13.14)
+3: Bharti Airtel Ltd. (7.66)","1: Financial Services (60.78)
+2: Information Technology (16.00)
+3: Telecommunication (7.66)",
+Thematic,NIFTY CONGLOMERATE 50,51,"September 01, 2025",6.32,23.52,16.93,1.1,0.92,"1: Larsen & Toubro Ltd. (10.65)
+2: Reliance Industries Ltd. (10.43)
+3: Tata Consultancy Services Ltd. (7.48)","1: Financial Services (15.93)
+2: Automobile and Auto Components (12.79)
+3: Metals & Mining (12.35)",
+Thematic,NIFTY500 MULTICAP INFRASTRUCTURE 50:30:20,75,"March 06, 2024",5.25,28.77,16.75,1.01,0.85,"1: Reliance Industries Ltd. (10.37)
+2: Bharti Airtel Ltd. (9.88)
+3: Larsen & Toubro Ltd. (8.35)","1: Oil, Gas & Consumable Fuels (18.46)
+2: Telecommunication (12.94)
+3: Capital Goods (11.75)",
+Thematic,NIFTY MNC,30,"January 02, 1995",4.73,17.87,13.06,0.73,0.79,"1: Maruti Suzuki India Ltd. (9.94)
+2: Hindustan Unilever Ltd. (9.71)
+3: Nestle India Ltd. (9.13)","1: Fast Moving Consumer Goods (35.48)
+2: Capital Goods (23.52)
+3: Automobile and Auto Components (18.78)",
+Thematic,Nifty Housing,50,"February 15, 2022",4.54,22.37,17.14,1.09,0.9,"1: Larsen & Toubro Ltd. (10.73)
+2: HDFC Bank Ltd. (9.69)
+3: ICICI Bank Ltd. (6.17)","1: Financial Services (25.14)
+2: Power (16.12)
+3: Construction Materials (12.90)",
+Thematic,Nifty India Digital,30,"December 14, 2021",4.32,20.51,18.41,0.99,0.76,"1: HCL Technologies Ltd. (7.86)
+2: Bharti Airtel Ltd. (7.71)
+3: Tata Consultancy Services Ltd. (7.51)","1: Information Technology (50.13)
+2: Consumer Services (23.63)
+3: Telecommunication (14.33)","1: Capital Goods (26.35)
+2: Power (19.91)
+3: Construction Materials (12.89)"
+Thematic,NIFTY INDIA SELECT 5 CORPORATE GROUPS (MAATR),42,"November 12, 2024",4.3,25.93,18.59,1.14,0.86,"1: Reliance Industries Ltd. (15.72)
+2: Mahindra & Mahindra Ltd. (14.34)
+3: UltraTech Cement Ltd. (6.70)","1: Oil, Gas & Consumable Fuels (16.55)
+2: Automobile and Auto Components (16.00)
+3: Construction Materials (14.24)",
+Sectoral,Nifty MidSmall Healthcare,30,"August 03, 2022",3.51,18.48,14.81,0.58,0.55,"1: Fortis Healthcare Ltd. (9.93)
+2: Lupin Ltd. (8.85)
+3: Laurus Labs Ltd. (6.90)",,
+Thematic,NIFTY INDIA INFRASTRUCTURE &amp LOGISTICS,100,"June 03, 2025",3.07,32.27,19.17,1.07,0.79,"1: Larsen & Toubro Ltd. (5.40)
+2: Bharti Airtel Ltd. (5.18)
+3: Bharat Electronics Ltd. (5.00)",,
+Thematic,Nifty Non-Cyclical Consumer Index,30,"November 17, 2021",2.88,19.61,13.52,0.75,0.78,"1: Bharti Airtel Ltd. (10.52)
+2: ITC Ltd. (10.41)
+3: Eternal Ltd. (9.15)","1: Fast Moving Consumer Goods (39.46)
+2: Consumer Services (25.61)
+3: Consumer Durables (17.34)",
+Thematic,Nifty MidSmall India Consumption,30,"October 11, 2022",2.58,24.75,16.61,0.85,0.73,"1: Hero MotoCorp Ltd. (8.22)
+2: Dixon Technologies (India) Ltd. (7.25)
+3: Fortis Healthcare Ltd. (6.09)","1: Consumer Durables (19.79)
+2: Fast Moving Consumer Goods (17.62)
+3: Consumer Services (16.45)",
+Sectoral,Nifty Healthcare,20,"November 18, 2020",2.45,17.7,15.58,0.6,0.54,"1: Sun Pharmaceutical Industries Ltd. (18.15)
+2: Divi's Laboratories Ltd. (8.72)
+3: Max Healthcare Institute Ltd. (8.69)",,
+Sectoral,Nifty500 Healthcare,50,"June 25, 2025",2.36,17.52,14.56,0.59,0.57,"1: Sun Pharmaceutical Industries Ltd. (10.29)
+2: Divi's Laboratories Ltd. (7.15)
+3: Max Healthcare Institute Ltd. (7.13)",,
+Sectoral,Nifty Chemicals,20,"March 11, 2025",1.82,21.05,18.32,0.88,0.68,"1: Pidilite Industries Ltd. (12.39)
+2: SRF Ltd. (11.76)
+3: UPL Ltd. (11.32)",,
+Thematic,NIFTY PSE,20,"January 02, 1995",1.07,38.52,22.29,1.04,0.66,"1: NTPC Ltd. (12.85)
+2: Bharat Electronics Ltd. (12.28)
+3: Power Grid Corporation of India Ltd. (10.50)","1: Oil, Gas & Consumable Fuels (35.18)
+2: Power (25.52)
+3: Capital Goods (22.17)",
+Thematic,NIFTY IPO,124,"July 19, 2024",0.88,14.62,18.16,0.91,0.71,"1: Hyundai Motor India Ltd. (9.78)
+2: Swiggy Ltd. (9.65)
+3: Waaree Energies Ltd. (9.14)","1: Consumer Services (23.31)
+2: Capital Goods (17.61)
+3: Automobile and Auto Components (13.31)",
+Thematic,NIFTY CPSE,11,"March 18, 2014",0.25,42.58,22.26,0.96,0.61,"1: Bharat Electronics Ltd. (20.75)
+2: NTPC Ltd. (19.43)
+3: Power Grid Corporation of India Ltd. (19.01)","1: Power (44.52)
+2: Oil, Gas & Consumable Fuels (30.75)
+3: Capital Goods (22.96)",
+Thematic,Nifty EV &amp New Age Automotive,36,"May 30, 2024",0.2,33.25,17.15,0.96,0.79,"1: Maruti Suzuki India Ltd. (7.97)
+2: Mahindra & Mahindra Ltd. (7.91)
+3: Tata Motors Passenger Vehicles Ltd. (4.94)",,
+Sectoral,Nifty Consumer Durables,15,"January 15, 2020",-1.16,20.3,17.21,0.84,0.69,"1: Titan Company Ltd. (36.32)
+2: Dixon Technologies (India) Ltd. (15.43)
+3: Havells India Ltd. (9.15)",,
+Thematic,Nifty Core Housing,30,"May 16, 2023",-1.22,15.66,17.17,1,0.82,"1: UltraTech Cement Ltd. (13.43)
+2: Asian Paints Ltd. (10.76)
+3: Grasim Industries Ltd. (10.47)","1: Construction Materials (37.25)
+2: Consumer Durables (32.32)
+3: Realty (20.15)",
+Sectoral,Nifty Pharma,20,"July 01, 2005",-1.76,15.4,16.11,0.58,0.51,"1: Sun Pharmaceutical Industries Ltd. (22.19)
+2: Divi's Laboratories Ltd. (10.66)
+3: Cipla Ltd. (10.51)",,"1: Realty (71.12)
+2: Power (18.56)
+3: Services (9.27)"
+Thematic,NIFTY SHARIAH 25,25,"May 12, 2014",-2.42,15.07,13.6,0.8,0.83,"1: Tata Consultancy Services Ltd. (10.17)
+2: Hindustan Unilever Ltd. (9.55)
+3: HCL Technologies Ltd. (7.94)","1: Information Technology (31.03)
+2: Fast Moving Consumer Goods (19.85)
+3: Consumer Durables (10.43)",
+Sectoral,Nifty FMCG,15,"September 22, 1999",-3.15,15.96,13.78,0.58,0.59,"1: ITC Ltd. (33.98)
+2: Hindustan Unilever Ltd. (18.75)
+3: Nestle India Ltd. (7.81)",,
+Sectoral,Nifty MidSmall IT & Telecom,20,"August 03, 2022",-3.5,27.62,22.13,1.05,0.67,"1: Persistent Systems Ltd. (15.29)
+2: Coforge Ltd. (14.31)
+3: Indus Towers Ltd. (11.57)",,
+Thematic,NIFTY SME EMERGE,460,"November 20, 2017",-4.87,36.33,16.92,0.51,0.43,"1: Oriana Power Ltd. (5.97)
+2: Vinyas Innovative Technologies Ltd. (2.78)
+3: Alpex Solar Ltd. (2.48)","1: Capital Goods (33.91)
+2: Services (7.83)
+3: Healthcare (6.86)",
+Sectoral,Nifty Realty,10,"August 30, 2007",-4.88,33.35,28.19,1.32,0.66,"1: DLF Ltd. (20.83)
+2: Godrej Properties Ltd. (14.76)
+3: Lodha Developers Ltd. (14.45)",,
+Thematic,NIFTY500 SHARIAH,209,"February 19, 2008",-5.02,17.24,13.85,0.83,0.85,"1: Infosys Ltd. (8.94)
+2: Tata Consultancy Services Ltd. (5.23)
+3: Hindustan Unilever Ltd. (3.66)","1: Information Technology (23.38)
+2: Healthcare (14.12)
+3: Fast Moving Consumer Goods (11.80)",
+Thematic,NIFTY ENERGY,40,"July 01, 2005",-6.37,21.55,20.14,1.04,0.73,"1: Reliance Industries Ltd. (10.52)
+2: Oil & Natural Gas Corporation Ltd. (9.90)
+3: Coal India Ltd. (8.81)","1: Oil, Gas & Consumable Fuels (50.71)
+2: Power (24.80)
+3: Capital Goods (24.50)","1: Automobile and Auto Components (64.24)
+2: Services (15.40)
+3: Consumer Services (13.93)"
+Thematic,NIFTY50 SHARIAH,18,"February 19, 2008",-7.67,11.55,14.41,0.8,0.78,"1: Infosys Ltd. (20.32)
+2: Tata Consultancy Services Ltd. (11.88)
+3: Hindustan Unilever Ltd. (8.32)","1: Information Technology (41.85)
+2: Healthcare (16.01)
+3: Fast Moving Consumer Goods (14.68)",
+Thematic,NIFTY INDIA CORPORATE GROUP INDEX - TATA GROUP 25% CAP,11,"December 16, 2015",-8.04,25.26,18.23,1.05,0.82,"1: Tata Consultancy Services Ltd. (24.91)
+2: Titan Company Ltd. (14.34)
+3: Tata Steel Ltd. (14.02)","1: Information Technology (26.66)
+2: Consumer Durables (17.26)
+3: Consumer Services (15.71)",
+Sectoral,Nifty IT,10,,-9.48,13.53,20.97,0.93,0.63,"1: Infosys Ltd. (28.26)
+2: Tata Consultancy Services Ltd. (21.84)
+3: HCL Technologies Ltd. (11.42)",,
+Thematic,NIFTY INDIA CORPORATE GROUP INDEX - TATA GROUP,23,"December 16, 2015",-11.93,16.17,16.94,0.92,0.77,"1: Tata Consultancy Services Ltd. (41.15)
+2: Titan Company Ltd. (12.37)
+3: Tata Steel Ltd. (8.49)","1: Information Technology (43.53)
+2: Consumer Durables (14.07)
+3: Consumer Services (10.31)",
+Thematic,Nifty India Railways PSU,16,"November 25, 2024",-14.4,34,27.57,1.12,0.56,"1: Indian Railway Finance Corporation Ltd. (18.71)
+2: Indian Railway Catering And Tourism Corporation Ltd. (18.41)
+3: Container Corporation of India Ltd. (15.96)","1: Construction (23.34)
+2: Financial Services (18.71)
+3: Consumer Services (18.41)",
+Sectoral,Nifty Media,10,"July 19, 2011",-23.21,2.25,27.69,1.03,0.52,"1: Zee Entertainment Enterprises Ltd. (23.03)
+2: PVR INOX Ltd. (21.40)
+3: Sun TV Network Ltd. (13.80)",,
+Thematic,Nifty Waves,42,"May 02, 2025",-24.8,9.86,24.16,0.96,0.56,"1: PVR INOX Ltd. (5.86)
+2: Sun TV Network Ltd. (5.66)
+3: Hathway Cable & Datacom Ltd. (5.20)","1: Media, Entertainment & Publication (100.00)",
